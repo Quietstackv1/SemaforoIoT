@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Semáforo IoT</string>
+
+    <string name="login_titulo">Semáforo IoT</string>
+    <string name="login_subtitulo">Control y monitoreo del cruce</string>
+    <string name="hint_correo">Correo</string>
+    <string name="hint_clave">Contraseña</string>
+    <string name="btn_ingresar">Iniciar sesión</string>
+    <string name="btn_registrar">Crear cuenta</string>
+    <string name="error_correo">Ingresa un correo válido</string>
+    <string name="error_clave_corta">Mínimo 6 caracteres</string>
+    <string name="error_credenciales">Correo o contraseña incorrectos</string>
+    <string name="error_bloqueado">Demasiados intentos. Espera %1$d s</string>
+    <string name="error_correo_usado">Ese correo ya tiene cuenta</string>
+    <string name="error_clave_debil">La contraseña es muy débil</string>
+    <string name="error_registro">No se pudo crear la cuenta</string>
+
+    <string name="panel_titulo">Panel del semáforo</string>
+    <string name="sesion_de">Sesión: %1$s</string>
+    <string name="conectando">Conectando con el semáforo…</string>
+    <string name="conectado">Conectado · %1$s</string>
+    <string name="reconectando">Sin conexión · reintento %1$d</string>
+    <string name="conexion_token">Acceso rechazado por el semáforo</string>
+    <string name="conexion_integridad">Dato dañado descartado, reintentando</string>
+    <string name="modo_auto">Modo: automático</string>
+    <string name="modo_fijo_rojo">Modo: fijo en rojo</string>
+    <string name="modo_fijo_verde">Modo: fijo en verde</string>
+    <string name="distancia">Sensor: %1$d cm</string>
+    <string name="distancia_sin_dato">Sensor: sin lectura</string>
+    <string name="btn_rojo">Fijar rojo</string>
+    <string name="btn_verde">Fijar verde</string>
+    <string name="btn_auto">Modo automático</string>
+    <string name="btn_lectura">Guardar lectura</string>
+    <string name="btn_historial">Ver historial</string>
+    <string name="btn_salir">Cerrar sesión</string>
+    <string name="comando_ok">Comando aplicado</string>
+    <string name="comando_fallo">El semáforo no respondió. Revisa el WiFi</string>
+    <string name="sin_lectura">Aún no hay lectura del semáforo</string>
+    <string name="lectura_guardada">Lectura guardada</string>
+    <string name="todo_sincronizado">Todo sincronizado con la nube</string>
+    <string name="pendientes">%1$d registros pendientes de subir</string>
+
+    <string name="historial_titulo">Historial de eventos</string>
+    <string name="historial_vacio">Todavía no hay eventos guardados</string>
+    <string name="btn_sincronizar">Sincronizar ahora</string>
+    <string name="btn_volver">Volver</string>
+    <string name="estado_sync">en la nube</string>
+    <string name="estado_pendiente">pendiente</string>
+</resources>

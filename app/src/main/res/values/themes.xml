@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.SemaforoIoT" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.SemaforoIoT" parent="Base.Theme.SemaforoIoT" />
+</resources>

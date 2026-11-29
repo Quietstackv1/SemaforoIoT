@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /eventos/{eventoId} {
+
+      function camposPermitidos() {
+        return ['uid', 'accion', 'valor', 'origen', 'dispositivo', 'fechaLocal', 'fechaServidor'];
+      }
+
+      function datosValidos(d) {
+        return d.keys().hasOnly(camposPermitidos())
+          && d.keys().hasAll(camposPermitidos())
+          && d.uid == request.auth.uid
+          && d.accion is string && d.accion.size() <= 20 && d.accion.matches('^[a-z_]+$')
+          && d.valor is string && d.valor.size() <= 100
+          && d.origen in ['app', 'arduino']
+          && d.dispositivo == 'semaforo-01'
+          && d.fechaLocal is int
+          && d.fechaServidor == request.time;
+      }
+
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+
+      allow create: if request.auth != null
+        && eventoId.matches(request.auth.uid + '_.*')
+        && datosValidos(request.resource.data);
+
+      allow update: if request.auth != null
+        && resource.data.uid == request.auth.uid
+        && datosValidos(request.resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fechaServidor']);
+
+      allow delete: if false;
+    }
+
+    match /{documento=**} {
+      allow read, write: if false;
+    }
+  }
+}

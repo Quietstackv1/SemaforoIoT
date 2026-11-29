@@ -1,0 +1,17 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+secrets.properties
+app/google-services.json
+arduino/semaforo_inteligente/arduino_secrets.h
+*.apk
+!entregables/*.apk
